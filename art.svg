@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" fill="none">
+<defs>
+<linearGradient id="p" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+<linearGradient id="m" x2="1" y2=".75"><stop stop-color="#6d9bff"/><stop offset="1" stop-color="#5a3df5"/></linearGradient>
+<linearGradient id="g" x2=".75" y2="1"><stop stop-color="#d9e0ff"/><stop offset="1" stop-color="#a7b6ff"/></linearGradient>
+<filter id="s" x="-60%" y="-60%" width="230%" height="240%"><feDropShadow dx="2" dy="14" stdDeviation="14" flood-color="#1b2a78" flood-opacity=".36"/></filter>
+<path id="star" d="M0 -20 Q2 -2 17 0 Q2 2 0 20 Q-2 2 -17 0 Q-2 -2 0 -20"/>
+</defs>
+<g stroke="#7d8fff" stroke-opacity=".25"><ellipse cx="245" cy="200" rx="227" ry="94" transform="rotate(-20 245 200)" stroke-dasharray="4 7"/><circle cx="240" cy="190" r="175" opacity=".35"/></g>
+<g filter="url(#s)" transform="rotate(-9 250 190)"><rect x="136" y="65" width="218" height="263" rx="23" fill="url(#g)" stroke="#c5cfff"/></g>
+<g filter="url(#s)" transform="rotate(9 250 190)"><rect x="148" y="49" width="212" height="263" rx="21" fill="#c3cdf5"/><rect x="148" y="44" width="212" height="263" rx="21" fill="url(#p)"/>
+<rect x="171" y="68" width="22" height="22" rx="6" fill="#344fff"/><path d="m177 79 4 4 7-9" stroke="white" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="202" y="73" width="80" height="10" rx="5" fill="#273f5f"/><circle cx="319" cy="78" r="3" fill="#a7b5ca"/><circle cx="329" cy="78" r="3" fill="#a7b5ca"/>
+<circle cx="252" cy="172" r="56" stroke="#cad6e9" stroke-width="14"/><circle cx="252" cy="172" r="56" stroke="#344fff" stroke-width="14" stroke-linecap="round" stroke-dasharray="307 352" transform="rotate(-90 252 172)"/>
+<text x="252" y="184" font-size="43" font-family="Arial,sans-serif" font-weight="800" text-anchor="middle" fill="#132943">88</text><g fill="#aabed7"><rect x="178" y="254" width="143" height="8" rx="4"/><rect x="178" y="272" width="102" height="8" rx="4"/></g></g>
+<g filter="url(#s)" transform="rotate(-7 120 240)"><rect x="54" y="191" width="122" height="101" rx="20" fill="#ffffff" stroke="#dbe2fb"/><g fill="url(#m)"><rect x="74" y="251" width="13" height="22" rx="4"/><rect x="97" y="238" width="13" height="35" rx="4"/><rect x="120" y="229" width="13" height="44" rx="4"/><rect x="143" y="211" width="13" height="62" rx="4"/></g></g>
+<g filter="url(#s)"><circle cx="362" cy="232" r="43" fill="#2b3bd0"/><circle cx="362" cy="228" r="43" fill="url(#m)"/><path d="m344 228 13 13 24 -27" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<use href="#star" x="96" y="91" fill="#7a6bff"/><use href="#star" x="415" y="127" fill="#13c9b1"/><use href="#star" transform="translate(392 97) scale(.52)" fill="#ff8fc0"/><circle cx="36" cy="246" r="4" fill="#07c38e"/><circle cx="387" cy="300" r="4" fill="#7696b5"/></svg>
